@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Заказ — Игромания</title>
+  <link rel="stylesheet" href="vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/menu.js" defer></script>
+</head>
+<body id="top">
+  <header>
+    <div class="container">
+      <a class="brand" href="index.html">Игромания</a>
+      <nav class="nav nav-pills" id="menu" aria-label="Основное меню"></nav>
+    </div>
+  </header>
+  <main class="container">
+    <h1>Заказ игры</h1>
+    <p>После отправки в новой вкладке появятся данные учебного заказа.</p>
+    <div class="row g-4">
+      <div class="col-md-7">
+        <form action="https://httpbin.org/get" method="get" target="_blank">
+          <label class="form-label" for="game">Название игры</label>
+          <input class="form-control mb-3" id="game" name="game" type="text" value="Шахматы" required>
+
+          <label class="form-label" for="quantity">Количество комплектов</label>
+          <input class="form-control mb-3" id="quantity" name="quantity" type="number" value="1" min="1" required>
+
+          <fieldset class="mb-3">
+            <legend class="fs-6">Способ получения</legend>
+            <div class="form-check">
+              <input class="form-check-input" id="pickup" name="delivery" type="radio" value="pickup" checked>
+              <label class="form-check-label" for="pickup">Самовывоз</label>
+            </div>
+            <div class="form-check">
+              <input class="form-check-input" id="courier" name="delivery" type="radio" value="courier">
+              <label class="form-check-label" for="courier">Курьер</label>
+            </div>
+          </fieldset>
+          <button class="btn btn-success" type="submit">Отправить заказ</button>
+        </form>
+      </div>
+      <div class="col-md-5">
+        <img class="img-fluid picture" src="images/dice.jpg" width="720" height="480" alt="Два игральных кубика">
+      </div>
+    </div>
+  </main>
+  <footer class="container"><a href="#top">К началу страницы ↑</a></footer>
+</body>
+</html>

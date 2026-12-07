@@ -1,0 +1,112 @@
+body {
+  background-color: #faf9f5;
+  color: #26362e;
+}
+
+.container {
+  max-width: 1000px;
+}
+
+header {
+  background-color: #ffffff;
+  border-bottom: 1px solid #d7ded7;
+  padding: 16px 0;
+}
+
+header .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.brand, h1, h2, h3 {
+  font-family: Georgia, serif;
+}
+
+.brand {
+  color: #234d39;
+  font-size: 26px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+a, .nav-link {
+  color: #245a40;
+}
+
+.nav-pills .nav-link.active {
+  background-color: #25553c;
+}
+
+main {
+  padding-top: 32px;
+  padding-bottom: 32px;
+}
+
+h1 {
+  margin-bottom: 16px;
+}
+
+h2 {
+  font-size: 26px;
+}
+
+h3 {
+  font-size: 22px;
+}
+
+section {
+  margin-top: 24px;
+  scroll-margin-top: 16px;
+}
+
+section > p {
+  max-width: 72ch;
+}
+
+.bookmarks {
+  margin: 24px 0;
+}
+
+.picture {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.card {
+  border-color: #d7ded7;
+}
+
+.price {
+  color: #245a40;
+  font-weight: bold;
+  margin-bottom: 0;
+}
+
+.portrait {
+  width: 96px;
+  height: 104px;
+  object-fit: cover;
+  object-position: center 25%;
+  border-radius: 4px;
+  margin-bottom: 12px;
+}
+
+footer {
+  border-top: 1px solid #d7ded7;
+  padding-top: 16px;
+  padding-bottom: 24px;
+}
+
+@media (max-width: 575px) {
+  main {
+    padding-top: 20px;
+  }
+
+  .nav-link {
+    padding: 8px;
+  }
+}

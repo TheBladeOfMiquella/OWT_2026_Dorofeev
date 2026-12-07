@@ -1,0 +1,50 @@
+{
+  "name": "Социология и социальная информатика",
+  "description": "На бакалавриате НИУ ВШЭ в Санкт-Петербурге мы изучаем, как устроено общество и как его исследовать. На программе работают с опросами и цифровыми данными, осваивают статистику и визуализацию.",
+  "url": "https://spb.hse.ru/ba/soc/",
+  "people": [
+    {
+      "role": "Студент",
+      "name": "Дорофеев Арсений Евгеньевич",
+      "photo": "images/student.jpg",
+      "email": "arevdorofeev@edu.hse.ru",
+      "emailLabel": "Учебная почта",
+      "links": [
+        {
+          "text": "Контрольная № 1",
+          "url": "https://thebladeofmiquella.github.io/OWT_2026_Dorofeev/"
+        },
+        {
+          "text": "Контрольная № 2",
+          "url": "index.html"
+        }
+      ]
+    },
+    {
+      "role": "Академический руководитель",
+      "name": "Немировская Анна Валентиновна",
+      "photo": "images/head.jpg",
+      "email": "annanemirov@hse.ru",
+      "emailLabel": "Рабочая почта",
+      "links": [
+        {
+          "text": "Страница ВШЭ",
+          "url": "https://www.hse.ru/org/persons/54306879"
+        }
+      ]
+    },
+    {
+      "role": "Менеджер программы",
+      "name": "Грекова Татьяна Валерьевна",
+      "photo": "images/manager.jpg",
+      "email": "sociology-spb@hse.ru",
+      "emailLabel": "Почта учебного офиса",
+      "links": [
+        {
+          "text": "Страница ВШЭ",
+          "url": "https://www.hse.ru/org/persons/584835889"
+        }
+      ]
+    }
+  ]
+}
