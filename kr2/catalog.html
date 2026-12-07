@@ -18,7 +18,39 @@
   </header>
   <main class="container">
     <h1>Каталог игр</h1>
-    <p>Подберите игру по числу участников. Цены указаны за один комплект.</p>
+    <p>Цены указаны за один комплект.</p>
+    <form id="filters" class="row g-2 mb-3" role="search" aria-label="Поиск игр">
+      <div class="col-12 col-md-6">
+        <label class="form-label" for="query">Поиск по названию, описанию или цене</label>
+        <input class="form-control" type="search" id="query" placeholder="Например, шахматы или 950">
+      </div>
+      <div class="col-6 col-md-3">
+        <label class="form-label" for="min-price">Цена от, ₽</label>
+        <input class="form-control" type="number" id="min-price" min="0" placeholder="От">
+      </div>
+      <div class="col-6 col-md-3">
+        <label class="form-label" for="max-price">Цена до, ₽</label>
+        <input class="form-control" type="number" id="max-price" min="0" placeholder="До">
+      </div>
+      <div class="col-6 col-md-3">
+        <label class="form-label" for="players">Число игроков</label>
+        <input class="form-control" type="number" id="players" min="1" placeholder="Любое">
+      </div>
+      <div class="col-6 col-md-5">
+        <label class="form-label" for="sort">Сортировка</label>
+        <select class="form-select" id="sort">
+          <option value="original">Как в каталоге</option>
+          <option value="az">По алфавиту, А–Я</option>
+          <option value="za">По алфавиту, Я–А</option>
+          <option value="cheap">Сначала дешевле</option>
+          <option value="expensive">Сначала дороже</option>
+        </select>
+      </div>
+      <div class="col-12 col-md-auto align-self-end">
+        <button class="btn btn-outline-secondary" id="clear" type="button">Сбросить</button>
+      </div>
+    </form>
+    <p id="count" role="status"></p>
     <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-3" id="games"></div>
     <p class="mt-4"><a class="btn btn-success" href="order.html">Перейти к заказу</a></p>
   </main>
